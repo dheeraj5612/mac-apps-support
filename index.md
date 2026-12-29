@@ -1,6 +1,6 @@
 # Privacy and support
 
-For Bellows, Dayleaf, Daymoss, Dustpan, Finegrain and Ledgerline on Mac.
+For Bellows, Cuemend, Dayleaf, Daymoss, Dustpan, Finegrain, Gatefold, Ledgerline and Stopbath on Mac.
 
 Last updated: December 29, 2026
 
