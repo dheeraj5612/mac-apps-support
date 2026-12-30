@@ -26,11 +26,11 @@
 <h2>Network requests</h2>
 <p>When you search for a city or load weather data for your chosen cities, Strata contacts these services. They receive your IP address and the information needed to answer the request. Their own privacy policies apply:</p>
 <ul>
-  <li><strong>MET Norway</strong> (<code>api.met.no</code>, CC BY 4.0) — global weather forecasts. MET Norway <a href="https://api.met.no/doc/TermsOfService">logs requests</a>, including your IP address and the coordinates of the city you selected. For a nearby forecast on Mac, these are the rounded coordinates described above.</li>
+  <li><strong>MET Norway</strong> (CC BY 4.0) — global weather forecasts. MET Norway <a href="https://api.met.no/doc/TermsOfService">logs requests</a>, including your IP address and the coordinates of the city you selected. For a nearby forecast on Mac, these are the rounded coordinates described above.</li>
   <li><strong>Apple Maps (Mac and iPhone) or the Android geocoding service</strong> receive your city search text. Apple Maps also supplies base maps.</li>
-  <li><strong>NOAA / NWS</strong> (<code>api.weather.gov</code>, <code>opengeo.ncep.noaa.gov</code>, <code>mapservices.weather.noaa.gov</code>, <code>cdn.star.nesdis.noaa.gov</code>, <code>aviationweather.gov</code>, <code>services.swpc.noaa.gov</code>, <code>spc.noaa.gov</code>) — US alerts, radar, GOES satellite, METAR, aurora, and storm reports. Global feeds (METAR, aurora, earthquakes, storm reports) are filtered locally on-device.</li>
+  <li><strong>NOAA / NWS</strong> — US alerts, radar, GOES satellite, METAR, aurora, and storm reports. Your location is not sent to get airport observations, aurora, earthquake or storm report data.</li>
   <li><strong>Environment and Climate Change Canada (GeoMet)</strong> — Canadian radar mosaics.</li>
-  <li><strong>USGS</strong> — global earthquake catalog filtered locally on-device.</li>
+  <li><strong>USGS</strong> — global earthquake information.</li>
 </ul>
 <h2>Contact</h2>
 <p>Forecast cards are made on your device. Taking a screenshot may show a sharing suggestion; Strata does not read the screenshot. Sharing requires your action. Links contain a weather snapshot and theme after the # sign, with the city hidden by default. Anyone with the link can read that snapshot. The page host receives ordinary web requests including your IP address, but browsers do not send the fragment in those requests.</p>
