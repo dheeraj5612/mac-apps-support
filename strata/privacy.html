@@ -16,14 +16,16 @@
 <p>Effective date: December 30, 2026</p>
 <div class="card">
   <strong>Zero tracking. Zero accounts. Zero ads.</strong>
-  <p>Strata does not require an account, does not request GPS location permission, does not run third-party analytics or ad SDKs, and does not sell personal data.</p>
+  <p>Strata does not require an account, does not run third-party analytics or ad SDKs, and does not sell personal data.</p>
 </div>
 <h2>What data stays on your device</h2>
 <p>Your saved cities, watch list, alert rules, reminder preferences, theme, units, and cached weather/radar downloads are stored locally. Device backups may include app data, depending on your backup settings. If you enable the Android watch integration, Strata sends weather and the selected city to Gadgetbridge.</p>
+<h2>Optional nearby forecast on Mac</h2>
+<p>Search by city without granting location access. If you select Use Current Location on Mac, Strata asks macOS for one approximate location. It rounds the coordinates to one decimal place before sending them to Apple for a place name and to weather services for forecasts and maps. The rounded place is saved like other cities and can refresh until removed. Strata does not monitor your location in the background or use it to choose a language. If permission is denied, search by city instead.</p>
 <h2>Network requests</h2>
-<p>When you search for a city or load weather data for your manually chosen cities, Strata contacts these services. They receive your IP address and the information needed to answer the request. Their own privacy policies apply:</p>
+<p>When you search for a city or load weather data for your chosen cities, Strata contacts these services. They receive your IP address and the information needed to answer the request. Their own privacy policies apply:</p>
 <ul>
-  <li><strong>MET Norway</strong> (<code>api.met.no</code>, CC BY 4.0) — global weather forecasts. MET Norway <a href="https://api.met.no/doc/TermsOfService">logs requests</a>, including your IP address and the coordinates of the city you selected. These coordinates are not a GPS reading of your device.</li>
+  <li><strong>MET Norway</strong> (<code>api.met.no</code>, CC BY 4.0) — global weather forecasts. MET Norway <a href="https://api.met.no/doc/TermsOfService">logs requests</a>, including your IP address and the coordinates of the city you selected. For a nearby forecast on Mac, these are the rounded coordinates described above.</li>
   <li><strong>Apple Maps (Mac and iPhone) or the Android geocoding service</strong> receive your city search text. Apple Maps also supplies base maps.</li>
   <li><strong>NOAA / NWS</strong> (<code>api.weather.gov</code>, <code>opengeo.ncep.noaa.gov</code>, <code>mapservices.weather.noaa.gov</code>, <code>cdn.star.nesdis.noaa.gov</code>, <code>aviationweather.gov</code>, <code>services.swpc.noaa.gov</code>, <code>spc.noaa.gov</code>) — US alerts, radar, GOES satellite, METAR, aurora, and storm reports. Global feeds (METAR, aurora, earthquakes, storm reports) are filtered locally on-device.</li>
   <li><strong>Environment and Climate Change Canada (GeoMet)</strong> — Canadian radar mosaics.</li>
