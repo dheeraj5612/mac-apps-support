@@ -4,7 +4,7 @@
 
 [Report a problem or ask a question](https://github.com/dheeraj5612/mac-apps-support/issues/new). Include the app name, iOS or iPadOS version, what you tried and what happened. Issues are public. Use invented examples. Do not post personal details, photos, receipts, scores, patterns or private files.
 
-- **Pulse:** Review recognized intervals before starting a timer. Allow notifications for scheduled cues. Keep the timer open if you need to see each transition.
+- **PulseForge:** Review recognized intervals before starting a timer. Allow notifications for scheduled cues. Keep the timer open if you need to see each transition.
 - **Habit:** Check the habit schedule and notification permission if a reminder is missing.
 - **Knit:** If a chart is faint, adjust its crop and grid before counting rows.
 - **Row:** Check the parsed instructions and repeats against your pattern. Use undo to correct a tap.
