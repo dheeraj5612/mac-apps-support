@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Strata Weather — Privacy Policy</title>
+<title>Drizzlewick: Privacy Policy</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #070E1A; color: #E8F0FA; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
   h1, h2 { color: #4DD0E1; }
@@ -12,28 +12,38 @@
 </style>
 </head>
 <body>
-<h1>Strata Weather — Privacy Policy</h1>
+<h1>Drizzlewick: Privacy Policy</h1>
+<p>If you choose a home illustration photo, the app keeps a small copy on this device, without camera or location metadata. It is excluded from backups and not included in shared forecasts. Delete it in visual settings.</p>
 <p>Effective date: December 30, 2026</p>
 <div class="card">
   <strong>Zero tracking. Zero accounts. Zero ads.</strong>
-  <p>Strata does not require an account, does not run third-party analytics or ad SDKs, and does not sell personal data.</p>
+  <p>Drizzlewick does not require an account, does not run third-party analytics or ad SDKs, and does not sell personal data.</p>
 </div>
 <h2>What data stays on your device</h2>
-<p>Your saved cities, watch list, alert rules, reminder preferences, theme, units, and cached weather/radar downloads are stored locally. Device backups may include app data, depending on your backup settings. If you enable the Android watch integration, Strata sends weather and the selected city to Gadgetbridge.</p>
+<p>Your saved cities, watch list, alert rules, reminder preferences, theme, units, and cached weather/radar downloads are stored locally. Device backups may include app data, depending on your backup settings. If you enable the Android watch integration, Drizzlewick sends weather and the selected city to Gadgetbridge.</p>
+<p>On iPhone, Forecast changes remembers up to two recent hourly outlooks per place and source, up to 16 in total. These include a place identifier, time zone, forecast times, temperatures and precipitation estimates. When you compare US forecasts, the app may also keep matching NWS forecast temperatures to check against nearby station readings. This check does not save the station readings. In Settings, turn off Remember recent forecasts to clear them and stop saving. Manually saved comparisons are separate.</p>
+<p>Saved place notes stay in the app’s local preferences. Deleting a saved place removes its note. Notes are excluded from spoken forecasts and shared weather cards.</p>
 <h2>Optional nearby forecast on Mac and iPhone</h2>
-<p>Search by city without granting location access. If you select Use Current Location on Mac or iPhone, Strata asks the system for one approximate location. It rounds the coordinates to one decimal place before sending them to Apple for a place name and to weather services for forecasts and maps. The rounded place is saved like other cities and can refresh until removed. Strata does not monitor your location in the background or use it to choose a language. If permission is denied, search by city instead.</p>
-<p>On new iPhone installations, the app shares the selected forecast, city and units with its Home Screen widget by default. The widget can request weather while Strata is closed. Switch off Share forecast with widget in settings to clear this shared forecast.</p>
+<p>Search by city without granting location access. Use Current Location requests a one-time fix. The app rounds coordinates to one decimal place by default. On iPhone, if you choose neighborhood weather and allow precise location, it rounds to three decimal places instead. Apple receives the rounded point for a place name. Weather services receive it for forecasts and maps. The saved place can refresh until removed. The app does not follow your movements in the background.</p>
+<p>On new iPhone installations with widget preview, sharing starts off. Some earlier versions enabled sharing by default. Updates retain the existing setting for the same provider. Previewing a widget uses the forecast on your phone. When Share forecast with widget is on, Drizzlewick shares the selected city, model, units, forecast and recent alert count with its widget. The widget can request weather while Drizzlewick is closed. Switch off Share forecast with widget in settings to clear this shared forecast.</p>
+<h2>Optional iPhone features</h2>
+<p>Calendar weather requires full calendar permission. The app reads selected calendars without editing events. Event text is not sent to weather services. A weather check for a saved destination uses that place’s coordinates. Disconnect Calendar in settings to stop.</p>
+<p>Local reminders use your device’s notification settings. Place names and forecast details may appear on the Lock Screen. Where available, notification history shows this app’s scheduled reminders and notifications still in Notification Center. It does not create a separate archive.</p>
+<p>Apple processes purchases and restores. The app checks purchase status to unlock subscriptions and one-time visual upgrades. It does not receive your payment card number.</p>
 <h2>Network requests</h2>
-<p>When you search for a city or load weather data for your chosen cities, Strata contacts these services. They receive your IP address and the information needed to answer the request. Their own privacy policies apply:</p>
+<p>When you search for a city or load weather data for your chosen cities, Drizzlewick contacts these services. They receive your IP address and the information needed to answer the request. Their own privacy policies apply:</p>
 <ul>
-  <li><strong>MET Norway</strong> (CC BY 4.0) — global weather forecasts. MET Norway <a href="https://api.met.no/doc/TermsOfService">logs requests</a>, including your IP address and the coordinates of the city you selected. For a nearby forecast on Mac, these are the rounded coordinates described above.</li>
+  <li><strong>Apple Weather</strong> receives the selected place when you request a comparison or choose Apple Weather as your main forecast where available. Comparison results and minute readings stay in memory. The app may also cache your main forecast on this device and checks its expiration before reuse.</li>
+  <li><strong>MET Norway</strong> (CC BY 4.0): global weather forecasts. MET Norway <a href="https://api.met.no/doc/TermsOfService">logs requests</a>, including your IP address and the coordinates of the city you selected. For a nearby forecast on Mac, these are the rounded coordinates described above.</li>
   <li><strong>Apple Maps (Mac and iPhone) or the Android geocoding service</strong> receive your city search text. Apple Maps also supplies base maps.</li>
-  <li><strong>NOAA / NWS</strong> — US alerts, radar, GOES satellite, METAR, aurora, and storm reports. Your location is not sent to get airport observations, aurora, earthquake or storm report data.</li>
-  <li><strong>Environment and Climate Change Canada (GeoMet)</strong> — Canadian radar mosaics.</li>
-  <li><strong>USGS</strong> — global earthquake information.</li>
+  <li><strong>NOAA / NWS</strong>: US alerts, optional US hourly forecast comparisons, radar, GOES satellite, METAR, aurora, and storm reports. Your location is not sent to get airport observations, aurora, earthquake or storm report data. Turning on an airport forecast (TAF) sends the airport code to aviationweather.gov, which can indicate your general area.</li>
+  <li><strong>Trail weather</strong> reads a GPX file you choose. Apple supplies the map. If you choose to check the displayed route samples, Drizzlewick sends up to five coordinate pairs to MET Norway and caches the forecasts. The GPX file stays on your device.</li>
+  <li><strong>Explore local weather</strong> downloads NOAA, EPA AirNow and NIFC (ArcGIS) data. Nearby station matching stays on your device. Opening coastal predictions sends the selected station code and requested dates to NOAA. Historical NOAA station records and climate normals are currently unavailable while source coverage is reviewed; no archive requests are made in this build. If enabled after review, the archive will be limited to eligible U.S. station metadata. Opening a station will send its code, selected and prior observation years, and a normals date range to NOAA. These can indicate your general area. The city used to match stations will not be sent by the archive feature, and its raw station responses will not be written to the shared weather cache.</li>
+  <li><strong>Environment and Climate Change Canada (GeoMet)</strong>: Canadian radar mosaics.</li>
+  <li><strong>USGS</strong>: global earthquake information.</li>
 </ul>
 <h2>Contact</h2>
-<p>Forecast cards are made on your device. Taking a screenshot may show a sharing suggestion; Strata does not read the screenshot. Sharing requires your action. Links contain a weather snapshot and theme after the # sign, with the city hidden by default. Anyone with the link can read that snapshot. The page host receives ordinary web requests including your IP address, but browsers do not send the fragment in those requests.</p>
-<p>Questions about privacy? Contact support via <a href="support.html">Strata Support</a>.</p>
+<p>Forecast cards are made on your device. Taking a screenshot may show a sharing suggestion; Drizzlewick does not read the screenshot. Sharing requires your action. Links contain a weather snapshot and theme after the # sign, with the city hidden by default. Anyone with the link can read that snapshot. The page host receives ordinary web requests including your IP address, but browsers do not send the fragment in those requests.</p>
+<p>If you email support, your email address and anything you include are shared with support to respond to your request. <a href="support.html">Contact Drizzlewick support</a>.</p>
 </body>
 </html>
