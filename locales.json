@@ -291,7 +291,8 @@
     "Turn your photos into a slideshow video.",
     "Log strength training sets and routines.",
     "Set a daily time budget for social apps and take mindful breaks.",
-    "Shield distracting apps on a schedule."
+    "Shield distracting apps on a schedule.",
+    "Add your signature to PDF documents."
   ],
   "translations": {
     "zh-Hans": [
@@ -559,7 +560,8 @@
       "将照片制作成幻灯片视频。",
       "记录力量训练组数和训练计划。",
       "为社交应用设置每日时长预算，并有意识地休息。",
-      "按计划屏蔽分心应用。"
+      "按计划屏蔽分心应用。",
+      "在 PDF 文档中添加签名。"
     ],
     "zh-Hant": [
       "語言",
@@ -826,7 +828,8 @@
       "將照片製作成幻燈片影片。",
       "記錄肌力訓練組數與訓練計畫。",
       "為社群 App 設定每日時間預算，並適時休息。",
-      "依排程封鎖分心的 App。"
+      "依排程封鎖分心的 App。",
+      "在 PDF 文件中加入簽名。"
     ],
     "es": [
       "Idioma",
@@ -1093,7 +1096,8 @@
       "Convierte tus fotos en un video de presentación.",
       "Registra series y rutinas de entrenamiento de fuerza.",
       "Define un límite diario para las apps sociales y haz pausas conscientes.",
-      "Bloquea las apps que te distraen según un horario."
+      "Bloquea las apps que te distraen según un horario.",
+      "Añade tu firma a documentos PDF."
     ],
     "hi": [
       "भाषा",
@@ -1360,7 +1364,8 @@
       "अपनी फ़ोटो से स्लाइडशो वीडियो बनाएं।",
       "स्ट्रेंथ ट्रेनिंग के सेट और रूटीन दर्ज करें।",
       "सोशल ऐप्स के लिए दैनिक समय सीमा तय करें और सजग विराम लें।",
-      "समय-सारणी के अनुसार ध्यान भटकाने वाले ऐप्स रोकें।"
+      "समय-सारणी के अनुसार ध्यान भटकाने वाले ऐप्स रोकें।",
+      "PDF दस्तावेज़ों में अपने हस्ताक्षर जोड़ें।"
     ],
     "ar": [
       "اللغة",
@@ -1627,7 +1632,8 @@
       "حوّل صورك إلى فيديو عرض شرائح.",
       "سجّل مجموعات وتمارين تدريب القوة.",
       "حدّد وقتًا يوميًا لتطبيقات التواصل وخذ فترات راحة واعية.",
-      "احجب التطبيقات المشتتة وفق جدول."
+      "احجب التطبيقات المشتتة وفق جدول.",
+      "أضف توقيعك إلى مستندات PDF."
     ],
     "pt-BR": [
       "Idioma",
@@ -1894,7 +1900,8 @@
       "Transforme suas fotos em um vídeo de apresentação.",
       "Registre séries e rotinas de treino de força.",
       "Defina um limite diário para apps sociais e faça pausas conscientes.",
-      "Bloqueie apps que distraem em horários programados."
+      "Bloqueie apps que distraem em horários programados.",
+      "Adicione sua assinatura a documentos PDF."
     ],
     "bn": [
       "ভাষা",
@@ -2161,7 +2168,8 @@
       "আপনার ছবি দিয়ে স্লাইডশো ভিডিও তৈরি করুন।",
       "শক্তিবর্ধক ব্যায়ামের সেট ও রুটিন লিখে রাখুন।",
       "সামাজিক অ্যাপের দৈনিক সময়সীমা ঠিক করুন এবং সচেতন বিরতি নিন।",
-      "সময়সূচি অনুযায়ী মনোযোগ নষ্টকারী অ্যাপ আটকে দিন।"
+      "সময়সূচি অনুযায়ী মনোযোগ নষ্টকারী অ্যাপ আটকে দিন।",
+      "PDF নথিতে আপনার স্বাক্ষর যোগ করুন।"
     ],
     "ru": [
       "Язык",
@@ -2428,7 +2436,8 @@
       "Создавайте видео-слайд-шоу из фотографий.",
       "Записывайте подходы и программы силовых тренировок.",
       "Задайте дневной лимит для соцсетей и делайте осознанные перерывы.",
-      "Блокируйте отвлекающие приложения по расписанию."
+      "Блокируйте отвлекающие приложения по расписанию.",
+      "Добавляйте подпись в документы PDF."
     ],
     "ja": [
       "言語",
@@ -2695,7 +2704,8 @@
       "写真をスライドショー動画にしましょう。",
       "筋力トレーニングのセットとルーティンを記録。",
       "SNSアプリの1日の時間枠を設定し、意識的に休憩しましょう。",
-      "スケジュールに沿って気が散るアプリを制限。"
+      "スケジュールに沿って気が散るアプリを制限。",
+      "PDF文書に署名を追加します。"
     ],
     "de": [
       "Sprache",
@@ -2962,7 +2972,8 @@
       "Erstelle aus deinen Fotos ein Diashow-Video.",
       "Erfasse Sätze und Routinen beim Krafttraining.",
       "Lege ein Tageslimit für soziale Apps fest und mache bewusste Pausen.",
-      "Blockiere ablenkende Apps nach Zeitplan."
+      "Blockiere ablenkende Apps nach Zeitplan.",
+      "Füge PDF-Dokumenten deine Unterschrift hinzu."
     ],
     "fr": [
       "Langue",
@@ -3229,7 +3240,8 @@
       "Transformez vos photos en vidéo diaporama.",
       "Notez vos séries et routines de musculation.",
       "Fixez un temps quotidien pour les apps sociales et faites des pauses réfléchies.",
-      "Bloquez les apps distrayantes selon un horaire."
+      "Bloquez les apps distrayantes selon un horaire.",
+      "Ajoutez votre signature aux documents PDF."
     ],
     "ko": [
       "언어",
@@ -3496,7 +3508,8 @@
       "사진을 슬라이드쇼 동영상으로 만들어 보세요.",
       "근력 운동 세트와 루틴을 기록하세요.",
       "소셜 앱의 일일 사용 시간을 정하고 의식적으로 휴식하세요.",
-      "일정에 따라 방해되는 앱을 차단하세요."
+      "일정에 따라 방해되는 앱을 차단하세요.",
+      "PDF 문서에 서명을 추가하세요."
     ],
     "id": [
       "Bahasa",
@@ -3763,7 +3776,8 @@
       "Ubah foto Anda menjadi video slideshow.",
       "Catat set dan rutinitas latihan kekuatan.",
       "Tetapkan batas waktu harian untuk aplikasi sosial dan beristirahat dengan sadar.",
-      "Blokir aplikasi yang mengganggu sesuai jadwal."
+      "Blokir aplikasi yang mengganggu sesuai jadwal.",
+      "Tambahkan tanda tangan Anda ke dokumen PDF."
     ],
     "tr": [
       "Dil",
@@ -4030,7 +4044,8 @@
       "Fotoğraflarınızı slayt gösterisi videosuna dönüştürün.",
       "Kuvvet antrenmanı setlerini ve rutinlerini kaydedin.",
       "Sosyal uygulamalara günlük süre sınırı koyun ve bilinçli molalar verin.",
-      "Dikkat dağıtan uygulamaları programa göre engelleyin."
+      "Dikkat dağıtan uygulamaları programa göre engelleyin.",
+      "PDF belgelerine imzanızı ekleyin."
     ],
     "it": [
       "Lingua",
@@ -4297,7 +4312,8 @@
       "Trasforma le tue foto in un video slideshow.",
       "Registra serie e routine di allenamento della forza.",
       "Imposta un limite giornaliero per le app social e fai pause consapevoli.",
-      "Blocca le app che distraggono secondo un programma."
+      "Blocca le app che distraggono secondo un programma.",
+      "Aggiungi la tua firma ai documenti PDF."
     ],
     "vi": [
       "Ngôn ngữ",
@@ -4564,7 +4580,8 @@
       "Biến ảnh của bạn thành video trình chiếu.",
       "Ghi lại hiệp và lịch tập sức mạnh.",
       "Đặt giới hạn thời gian hằng ngày cho ứng dụng mạng xã hội và nghỉ ngơi có ý thức.",
-      "Chặn ứng dụng gây xao nhãng theo lịch."
+      "Chặn ứng dụng gây xao nhãng theo lịch.",
+      "Thêm chữ ký của bạn vào tài liệu PDF."
     ],
     "ur": [
       "زبان",
@@ -4831,7 +4848,8 @@
       "اپنی تصاویر کو سلائیڈ شو ویڈیو میں بدلیں۔",
       "طاقت کی تربیت کے سیٹ اور معمولات درج کریں۔",
       "سوشل ایپس کے لیے روزانہ وقت مقرر کریں اور سوچ سمجھ کر وقفے لیں۔",
-      "شیڈول کے مطابق توجہ بٹانے والی ایپس کو روکیں۔"
+      "شیڈول کے مطابق توجہ بٹانے والی ایپس کو روکیں۔",
+      "PDF دستاویزات میں اپنے دستخط شامل کریں۔"
     ],
     "pl": [
       "Język",
@@ -5098,7 +5116,8 @@
       "Zamień zdjęcia w pokaz slajdów wideo.",
       "Zapisuj serie i plany treningu siłowego.",
       "Ustal dzienny limit czasu dla aplikacji społecznościowych i rób uważne przerwy.",
-      "Blokuj rozpraszające aplikacje według harmonogramu."
+      "Blokuj rozpraszające aplikacje według harmonogramu.",
+      "Dodaj podpis do dokumentów PDF."
     ],
     "nl": [
       "Taal",
@@ -5365,7 +5384,8 @@
       "Maak van je foto's een diavoorstellingsvideo.",
       "Houd sets en routines voor krachttraining bij.",
       "Stel een dagelijkse tijdslimiet in voor sociale apps en neem bewuste pauzes.",
-      "Blokkeer afleidende apps volgens een schema."
+      "Blokkeer afleidende apps volgens een schema.",
+      "Voeg je handtekening toe aan PDF-documenten."
     ],
     "th": [
       "ภาษา",
@@ -5632,7 +5652,8 @@
       "เปลี่ยนรูปภาพของคุณเป็นวิดีโอสไลด์โชว์",
       "บันทึกเซ็ตและกิจวัตรการฝึกความแข็งแรง",
       "กำหนดเวลาใช้แอปโซเชียลต่อวันและพักอย่างมีสติ",
-      "บล็อกแอปที่รบกวนสมาธิตามกำหนดเวลา"
+      "บล็อกแอปที่รบกวนสมาธิตามกำหนดเวลา",
+      "เพิ่มลายเซ็นของคุณลงในเอกสาร PDF"
     ],
     "fa": [
       "زبان",
@@ -5899,7 +5920,8 @@
       "عکس‌هایتان را به ویدیوی اسلایدشو تبدیل کنید.",
       "ست‌ها و برنامه‌های تمرین قدرتی را ثبت کنید.",
       "برای برنامه‌های اجتماعی محدودیت روزانه بگذارید و آگاهانه استراحت کنید.",
-      "برنامه‌های حواس‌پرت‌کن را طبق زمان‌بندی مسدود کنید."
+      "برنامه‌های حواس‌پرت‌کن را طبق زمان‌بندی مسدود کنید.",
+      "امضای خود را به اسناد PDF اضافه کنید."
     ],
     "uk": [
       "Мова",
@@ -6166,7 +6188,8 @@
       "Перетворюйте фотографії на відео-слайдшоу.",
       "Записуйте підходи та плани силових тренувань.",
       "Встановіть денний ліміт для соцмереж і робіть усвідомлені перерви.",
-      "Блокуйте відволікальні програми за розкладом."
+      "Блокуйте відволікальні програми за розкладом.",
+      "Додавайте підпис до документів PDF."
     ],
     "mr": [
       "भाषा",
@@ -6433,7 +6456,8 @@
       "तुमच्या फोटोंचे स्लाइडशो व्हिडिओ बनवा.",
       "सामर्थ्य प्रशिक्षणाचे सेट आणि दिनक्रम नोंदवा.",
       "सोशल अॅप्ससाठी रोजची वेळमर्यादा ठरवा आणि जाणीवपूर्वक विश्रांती घ्या.",
-      "वेळापत्रकानुसार लक्ष विचलित करणारे अॅप्स रोखा."
+      "वेळापत्रकानुसार लक्ष विचलित करणारे अॅप्स रोखा.",
+      "PDF दस्तऐवजांमध्ये तुमची स्वाक्षरी जोडा."
     ],
     "te": [
       "భాష",
@@ -6700,7 +6724,8 @@
       "మీ ఫోటోలను స్లైడ్‌షో వీడియోగా మార్చండి.",
       "శక్తి శిక్షణ సెట్లు మరియు వ్యాయామ క్రమాలను నమోదు చేయండి.",
       "సోషల్ యాప్‌లకు రోజువారీ సమయ పరిమితి పెట్టి, మనస్ఫూర్తిగా విరామాలు తీసుకోండి.",
-      "షెడ్యూల్ ప్రకారం దృష్టి మళ్లించే యాప్‌లను నిరోధించండి."
+      "షెడ్యూల్ ప్రకారం దృష్టి మళ్లించే యాప్‌లను నిరోధించండి.",
+      "PDF పత్రాలకు మీ సంతకాన్ని జోడించండి."
     ],
     "ta": [
       "மொழி",
@@ -6967,7 +6992,8 @@
       "உங்கள் படங்களை ஸ்லைடுஷோ காணொளியாக மாற்றுங்கள்.",
       "வலிமைப் பயிற்சித் தொகுதிகளையும் வழக்கங்களையும் பதிவு செய்யுங்கள்.",
       "சமூகச் செயலிகளுக்கு தினசரி நேர வரம்பை அமைத்து விழிப்புணர்வுடன் இடைவேளை எடுங்கள்.",
-      "அட்டவணைப்படி கவனத்தைச் சிதறடிக்கும் செயலிகளைத் தடுக்கவும்."
+      "அட்டவணைப்படி கவனத்தைச் சிதறடிக்கும் செயலிகளைத் தடுக்கவும்.",
+      "PDF ஆவணங்களில் உங்கள் கையொப்பத்தைச் சேர்க்கவும்."
     ]
   }
 }
