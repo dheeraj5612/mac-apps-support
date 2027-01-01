@@ -5852,166 +5852,6 @@
       "ta"
     ]
   },
-  "Clear": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
-  "Mostly clear": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
-  "Partly cloudy": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
-  "Overcast": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
-  "Fog": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
   "Freezing fog": {
     "locations": [
       "strata/forecast.html"
@@ -6045,38 +5885,6 @@
     ]
   },
   "Light drizzle": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
-  "Drizzle": {
     "locations": [
       "strata/forecast.html"
     ],
@@ -6236,38 +6044,6 @@
       "ta"
     ]
   },
-  "Rain": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
   "Heavy rain": {
     "locations": [
       "strata/forecast.html"
@@ -6396,38 +6172,6 @@
       "ta"
     ]
   },
-  "Snow": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
   "Heavy snow": {
     "locations": [
       "strata/forecast.html"
@@ -6524,38 +6268,6 @@
       "ta"
     ]
   },
-  "Showers": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
   "Heavy showers": {
     "locations": [
       "strata/forecast.html"
@@ -6621,38 +6333,6 @@
     ]
   },
   "Heavy snow showers": {
-    "locations": [
-      "strata/forecast.html"
-    ],
-    "missing": [
-      "zh-Hans",
-      "zh-Hant",
-      "es",
-      "hi",
-      "ar",
-      "pt-BR",
-      "bn",
-      "ru",
-      "ja",
-      "de",
-      "fr",
-      "ko",
-      "id",
-      "tr",
-      "it",
-      "vi",
-      "ur",
-      "pl",
-      "nl",
-      "th",
-      "fa",
-      "uk",
-      "mr",
-      "te",
-      "ta"
-    ]
-  },
-  "Thunderstorm": {
     "locations": [
       "strata/forecast.html"
     ],

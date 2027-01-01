@@ -298,7 +298,17 @@
     "Keep short reminders on your Lock Screen.",
     "For a problem or privacy question,",
     "Information sent to other services",
-    "Prepare job estimates and follow them up."
+    "Prepare job estimates and follow them up.",
+    "Clear",
+    "Mostly clear",
+    "Partly cloudy",
+    "Overcast",
+    "Fog",
+    "Drizzle",
+    "Rain",
+    "Snow",
+    "Showers",
+    "Thunderstorm"
   ],
   "translations": {
     "zh-Hans": [
@@ -573,7 +583,17 @@
       "在锁定屏幕上保留简短提醒。",
       "如遇问题或有隐私疑问，",
       "发送给其他服务的信息",
-      "准备工作报价并跟进。"
+      "准备工作报价并跟进。",
+      "晴",
+      "大致晴朗",
+      "局部多云",
+      "阴",
+      "雾",
+      "毛毛雨",
+      "雨",
+      "雪",
+      "阵雨",
+      "雷暴"
     ],
     "zh-Hant": [
       "語言",
@@ -847,7 +867,17 @@
       "在鎖定畫面上保留簡短提醒。",
       "如遇問題或有隱私疑問，",
       "傳送給其他服務的資訊",
-      "準備工作估價並追蹤進度。"
+      "準備工作估價並追蹤進度。",
+      "晴",
+      "大致晴朗",
+      "局部多雲",
+      "陰",
+      "霧",
+      "毛毛雨",
+      "雨",
+      "雪",
+      "陣雨",
+      "雷暴"
     ],
     "es": [
       "Idioma",
@@ -1121,7 +1151,17 @@
       "Mantén recordatorios breves en la pantalla bloqueada.",
       "Si tienes un problema o una pregunta sobre privacidad,",
       "Información enviada a otros servicios",
-      "Prepara presupuestos de trabajo y hazles seguimiento."
+      "Prepara presupuestos de trabajo y hazles seguimiento.",
+      "Despejado",
+      "Mayormente despejado",
+      "Parcialmente nublado",
+      "Cubierto",
+      "Niebla",
+      "Llovizna",
+      "Lluvia",
+      "Nieve",
+      "Chubascos",
+      "Tormenta eléctrica"
     ],
     "hi": [
       "भाषा",
@@ -1395,7 +1435,17 @@
       "लॉक स्क्रीन पर छोटे रिमाइंडर रखें।",
       "किसी समस्या या गोपनीयता संबंधी प्रश्न के लिए,",
       "अन्य सेवाओं को भेजी गई जानकारी",
-      "काम के अनुमान तैयार करें और उनकी प्रगति पर नज़र रखें।"
+      "काम के अनुमान तैयार करें और उनकी प्रगति पर नज़र रखें।",
+      "साफ़",
+      "अधिकतर साफ़",
+      "आंशिक बादल",
+      "बादल छाए",
+      "कोहरा",
+      "बूंदाबांदी",
+      "बारिश",
+      "बर्फ़",
+      "बौछारें",
+      "आंधी-तूफ़ान"
     ],
     "ar": [
       "اللغة",
@@ -1669,7 +1719,17 @@
       "احتفظ بتذكيرات قصيرة على شاشة القفل.",
       "إذا واجهت مشكلة أو كان لديك سؤال عن الخصوصية،",
       "المعلومات المرسلة إلى خدمات أخرى",
-      "أعد تقديرات العمل وتابعها."
+      "أعد تقديرات العمل وتابعها.",
+      "صحو",
+      "صحو غالبًا",
+      "غائم جزئيًا",
+      "غائم",
+      "ضباب",
+      "رذاذ",
+      "مطر",
+      "ثلج",
+      "زخات مطر",
+      "عاصفة رعدية"
     ],
     "pt-BR": [
       "Idioma",
@@ -1943,7 +2003,17 @@
       "Mantenha lembretes curtos na Tela Bloqueada.",
       "Em caso de problema ou dúvida sobre privacidade,",
       "Informações enviadas a outros serviços",
-      "Prepare orçamentos de trabalho e acompanhe-os."
+      "Prepare orçamentos de trabalho e acompanhe-os.",
+      "Céu limpo",
+      "Predominantemente limpo",
+      "Parcialmente nublado",
+      "Encoberto",
+      "Nevoeiro",
+      "Garoa",
+      "Chuva",
+      "Neve",
+      "Pancadas de chuva",
+      "Tempestade com raios"
     ],
     "bn": [
       "ভাষা",
@@ -2217,7 +2287,17 @@
       "লক স্ক্রিনে ছোট অনুস্মারক রাখুন।",
       "কোনো সমস্যা বা গোপনীয়তা নিয়ে প্রশ্ন থাকলে,",
       "অন্য পরিষেবায় পাঠানো তথ্য",
-      "কাজের আনুমানিক খরচ তৈরি করুন এবং তার অগ্রগতি দেখুন।"
+      "কাজের আনুমানিক খরচ তৈরি করুন এবং তার অগ্রগতি দেখুন।",
+      "পরিষ্কার",
+      "বেশিরভাগ পরিষ্কার",
+      "আংশিক মেঘলা",
+      "মেঘাচ্ছন্ন",
+      "কুয়াশা",
+      "গুঁড়ি গুঁড়ি বৃষ্টি",
+      "বৃষ্টি",
+      "তুষার",
+      "বিক্ষিপ্ত বৃষ্টি",
+      "বজ্রঝড়"
     ],
     "ru": [
       "Язык",
@@ -2491,7 +2571,17 @@
       "Размещайте короткие напоминания на экране блокировки.",
       "Если у вас возникла проблема или вопрос о конфиденциальности,",
       "Информация, отправляемая другим службам",
-      "Составляйте сметы на работы и отслеживайте их."
+      "Составляйте сметы на работы и отслеживайте их.",
+      "Ясно",
+      "Преимущественно ясно",
+      "Переменная облачность",
+      "Пасмурно",
+      "Туман",
+      "Морось",
+      "Дождь",
+      "Снег",
+      "Ливни",
+      "Гроза"
     ],
     "ja": [
       "言語",
@@ -2765,7 +2855,17 @@
       "ロック画面に短いリマインダーを表示します。",
       "問題やプライバシーに関するご質問は、",
       "他のサービスに送信される情報",
-      "仕事の見積もりを作成し、進捗を管理できます。"
+      "仕事の見積もりを作成し、進捗を管理できます。",
+      "快晴",
+      "おおむね晴れ",
+      "所により曇り",
+      "曇り",
+      "霧",
+      "霧雨",
+      "雨",
+      "雪",
+      "にわか雨",
+      "雷雨"
     ],
     "de": [
       "Sprache",
@@ -3039,7 +3139,17 @@
       "Kurze Erinnerungen auf dem Sperrbildschirm anzeigen.",
       "Bei einem Problem oder einer Frage zum Datenschutz",
       "An andere Dienste gesendete Informationen",
-      "Erstellen und verfolgen Sie Kostenvoranschläge für Aufträge."
+      "Erstellen und verfolgen Sie Kostenvoranschläge für Aufträge.",
+      "Klar",
+      "Überwiegend klar",
+      "Teilweise bewölkt",
+      "Bedeckt",
+      "Nebel",
+      "Nieselregen",
+      "Regen",
+      "Schnee",
+      "Schauer",
+      "Gewitter"
     ],
     "fr": [
       "Langue",
@@ -3313,7 +3423,17 @@
       "Gardez de courts rappels sur votre écran verrouillé.",
       "Pour un problème ou une question sur la confidentialité,",
       "Informations envoyées à d’autres services",
-      "Préparez des devis et assurez leur suivi."
+      "Préparez des devis et assurez leur suivi.",
+      "Dégagé",
+      "Généralement dégagé",
+      "Partiellement nuageux",
+      "Couvert",
+      "Brouillard",
+      "Bruine",
+      "Pluie",
+      "Neige",
+      "Averses",
+      "Orage"
     ],
     "ko": [
       "언어",
@@ -3587,7 +3707,17 @@
       "잠금 화면에 짧은 미리 알림을 표시하세요.",
       "문제나 개인정보 보호에 관한 질문이 있으면",
       "다른 서비스로 전송되는 정보",
-      "작업 견적을 작성하고 진행 상황을 추적하세요."
+      "작업 견적을 작성하고 진행 상황을 추적하세요.",
+      "맑음",
+      "대체로 맑음",
+      "부분적으로 흐림",
+      "흐림",
+      "안개",
+      "이슬비",
+      "비",
+      "눈",
+      "소나기",
+      "뇌우"
     ],
     "id": [
       "Bahasa",
@@ -3861,7 +3991,17 @@
       "Simpan pengingat singkat di Layar Terkunci.",
       "Jika ada masalah atau pertanyaan tentang privasi,",
       "Informasi yang dikirim ke layanan lain",
-      "Buat estimasi pekerjaan dan tindak lanjuti."
+      "Buat estimasi pekerjaan dan tindak lanjuti.",
+      "Cerah",
+      "Sebagian besar cerah",
+      "Berawan sebagian",
+      "Mendung",
+      "Kabut",
+      "Gerimis",
+      "Hujan",
+      "Salju",
+      "Hujan sesaat",
+      "Badai petir"
     ],
     "tr": [
       "Dil",
@@ -4135,7 +4275,17 @@
       "Kilit Ekranınızda kısa anımsatıcılar tutun.",
       "Bir sorun veya gizlilikle ilgili bir sorunuz varsa,",
       "Diğer hizmetlere gönderilen bilgiler",
-      "İş teklifleri hazırlayın ve takip edin."
+      "İş teklifleri hazırlayın ve takip edin.",
+      "Açık",
+      "Çoğunlukla açık",
+      "Parçalı bulutlu",
+      "Kapalı",
+      "Sis",
+      "Çisenti",
+      "Yağmur",
+      "Kar",
+      "Sağanak",
+      "Gök gürültülü fırtına"
     ],
     "it": [
       "Lingua",
@@ -4409,7 +4559,17 @@
       "Tieni brevi promemoria sulla schermata di blocco.",
       "Per un problema o una domanda sulla privacy,",
       "Informazioni inviate ad altri servizi",
-      "Prepara preventivi di lavoro e seguine l’avanzamento."
+      "Prepara preventivi di lavoro e seguine l’avanzamento.",
+      "Sereno",
+      "Prevalentemente sereno",
+      "Parzialmente nuvoloso",
+      "Coperto",
+      "Nebbia",
+      "Pioviggine",
+      "Pioggia",
+      "Neve",
+      "Rovesci",
+      "Temporale"
     ],
     "vi": [
       "Ngôn ngữ",
@@ -4683,7 +4843,17 @@
       "Giữ lời nhắc ngắn trên Màn hình khóa.",
       "Nếu gặp sự cố hoặc có câu hỏi về quyền riêng tư,",
       "Thông tin được gửi đến các dịch vụ khác",
-      "Lập báo giá công việc và theo dõi tiến độ."
+      "Lập báo giá công việc và theo dõi tiến độ.",
+      "Quang đãng",
+      "Trời khá quang",
+      "Có mây rải rác",
+      "U ám",
+      "Sương mù",
+      "Mưa phùn",
+      "Mưa",
+      "Tuyết",
+      "Mưa rào",
+      "Dông"
     ],
     "ur": [
       "زبان",
@@ -4957,7 +5127,17 @@
       "اپنی لاک اسکرین پر مختصر یاد دہانیاں رکھیں۔",
       "کسی مسئلے یا رازداری سے متعلق سوال کے لیے،",
       "دوسری سروسز کو بھیجی گئی معلومات",
-      "کام کے تخمینے تیار کریں اور ان کی پیش رفت پر نظر رکھیں۔"
+      "کام کے تخمینے تیار کریں اور ان کی پیش رفت پر نظر رکھیں۔",
+      "صاف",
+      "زیادہ تر صاف",
+      "جزوی ابر آلود",
+      "ابر آلود",
+      "دھند",
+      "بوندا باندی",
+      "بارش",
+      "برف",
+      "بارش کی بوچھاڑیں",
+      "گرج چمک کا طوفان"
     ],
     "pl": [
       "Język",
@@ -5231,7 +5411,17 @@
       "Umieszczaj krótkie przypomnienia na ekranie blokady.",
       "W razie problemu lub pytania dotyczącego prywatności",
       "Informacje wysyłane do innych usług",
-      "Przygotowuj wyceny prac i śledź ich realizację."
+      "Przygotowuj wyceny prac i śledź ich realizację.",
+      "Bezchmurnie",
+      "Przeważnie bezchmurnie",
+      "Częściowe zachmurzenie",
+      "Pochmurno",
+      "Mgła",
+      "Mżawka",
+      "Deszcz",
+      "Śnieg",
+      "Przelotne opady",
+      "Burza"
     ],
     "nl": [
       "Taal",
@@ -5505,7 +5695,17 @@
       "Bewaar korte herinneringen op je toegangsscherm.",
       "Bij een probleem of vraag over privacy",
       "Informatie die naar andere diensten wordt verzonden",
-      "Maak offertes voor opdrachten en volg ze op."
+      "Maak offertes voor opdrachten en volg ze op.",
+      "Helder",
+      "Overwegend helder",
+      "Halfbewolkt",
+      "Bewolkt",
+      "Mist",
+      "Motregen",
+      "Regen",
+      "Sneeuw",
+      "Buien",
+      "Onweer"
     ],
     "th": [
       "ภาษา",
@@ -5779,7 +5979,17 @@
       "เก็บรายการเตือนความจำสั้น ๆ บนหน้าจอล็อก",
       "หากพบปัญหาหรือมีคำถามเกี่ยวกับความเป็นส่วนตัว",
       "ข้อมูลที่ส่งไปยังบริการอื่น",
-      "จัดทำใบประมาณราคางานและติดตามความคืบหน้า"
+      "จัดทำใบประมาณราคางานและติดตามความคืบหน้า",
+      "ท้องฟ้าแจ่มใส",
+      "ท้องฟ้าแจ่มใสเป็นส่วนใหญ่",
+      "มีเมฆบางส่วน",
+      "เมฆครึ้ม",
+      "หมอก",
+      "ฝนละออง",
+      "ฝน",
+      "หิมะ",
+      "ฝนตกเป็นช่วง",
+      "พายุฝนฟ้าคะนอง"
     ],
     "fa": [
       "زبان",
@@ -6053,7 +6263,17 @@
       "یادآورهای کوتاه را در صفحه قفل نگه دارید.",
       "برای مشکل یا پرسش درباره حریم خصوصی،",
       "اطلاعات ارسال‌شده به سرویس‌های دیگر",
-      "برآوردهای کاری تهیه کنید و پیگیری‌شان کنید."
+      "برآوردهای کاری تهیه کنید و پیگیری‌شان کنید.",
+      "صاف",
+      "عمدتاً صاف",
+      "نیمه‌ابری",
+      "ابری",
+      "مه",
+      "نم‌نم باران",
+      "باران",
+      "برف",
+      "رگبار",
+      "رعدوبرق"
     ],
     "uk": [
       "Мова",
@@ -6327,7 +6547,17 @@
       "Розміщуйте короткі нагадування на замкненому екрані.",
       "Якщо виникла проблема або запитання щодо конфіденційності,",
       "Інформація, що надсилається іншим службам",
-      "Складайте кошториси робіт і відстежуйте їх."
+      "Складайте кошториси робіт і відстежуйте їх.",
+      "Ясно",
+      "Переважно ясно",
+      "Мінлива хмарність",
+      "Похмуро",
+      "Туман",
+      "Мряка",
+      "Дощ",
+      "Сніг",
+      "Зливи",
+      "Гроза"
     ],
     "mr": [
       "भाषा",
@@ -6601,7 +6831,17 @@
       "लॉक स्क्रीनवर लहान स्मरणपत्रे ठेवा.",
       "समस्या किंवा गोपनीयतेबद्दल प्रश्न असल्यास,",
       "इतर सेवांना पाठवलेली माहिती",
-      "कामाचे अंदाजपत्रक तयार करा आणि त्याचा पाठपुरावा करा."
+      "कामाचे अंदाजपत्रक तयार करा आणि त्याचा पाठपुरावा करा.",
+      "निरभ्र",
+      "बहुतेक निरभ्र",
+      "अंशतः ढगाळ",
+      "ढगाळ",
+      "धुके",
+      "रिमझिम पाऊस",
+      "पाऊस",
+      "हिमवर्षाव",
+      "पावसाच्या सरी",
+      "गडगडाटी वादळ"
     ],
     "te": [
       "భాష",
@@ -6875,7 +7115,17 @@
       "లాక్ స్క్రీన్‌పై చిన్న రిమైండర్‌లను ఉంచండి.",
       "సమస్య లేదా గోప్యత గురించి ప్రశ్న ఉంటే,",
       "ఇతర సేవలకు పంపిన సమాచారం",
-      "పని అంచనాలను సిద్ధం చేసి వాటిని అనుసరించండి."
+      "పని అంచనాలను సిద్ధం చేసి వాటిని అనుసరించండి.",
+      "నిర్మలంగా",
+      "ఎక్కువగా నిర్మలంగా",
+      "పాక్షికంగా మేఘావృతం",
+      "మేఘావృతం",
+      "పొగమంచు",
+      "తుంపర్లు",
+      "వర్షం",
+      "మంచు",
+      "జల్లులు",
+      "ఉరుములతో కూడిన తుఫాను"
     ],
     "ta": [
       "மொழி",
@@ -7149,7 +7399,17 @@
       "பூட்டுத் திரையில் குறுகிய நினைவூட்டல்களை வைத்திருங்கள்.",
       "சிக்கல் அல்லது தனியுரிமை குறித்த கேள்விக்கு,",
       "மற்ற சேவைகளுக்கு அனுப்பப்படும் தகவல்",
-      "பணி மதிப்பீடுகளைத் தயாரித்து அவற்றைப் பின்தொடரவும்."
+      "பணி மதிப்பீடுகளைத் தயாரித்து அவற்றைப் பின்தொடரவும்.",
+      "தெளிவு",
+      "பெரும்பாலும் தெளிவு",
+      "ஓரளவு மேகமூட்டம்",
+      "மேகமூட்டம்",
+      "மூடுபனி",
+      "தூறல்",
+      "மழை",
+      "பனிப்பொழிவு",
+      "மழைச்சாரல்",
+      "இடியுடன் கூடிய புயல்"
     ]
   }
 }
