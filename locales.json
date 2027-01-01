@@ -295,7 +295,10 @@
     "Add your signature to PDF documents.",
     "Convert and combine PDFs and images.",
     "Create invoices and track what is due.",
-    "Keep short reminders on your Lock Screen."
+    "Keep short reminders on your Lock Screen.",
+    "For a problem or privacy question,",
+    "Information sent to other services",
+    "Prepare job estimates and follow them up."
   ],
   "translations": {
     "zh-Hans": [
@@ -567,7 +570,10 @@
       "在 PDF 文档中添加签名。",
       "转换和合并 PDF 与图像。",
       "创建发票并跟踪应收款项。",
-      "在锁定屏幕上保留简短提醒。"
+      "在锁定屏幕上保留简短提醒。",
+      "如遇问题或有隐私疑问，",
+      "发送给其他服务的信息",
+      "准备工作报价并跟进。"
     ],
     "zh-Hant": [
       "語言",
@@ -838,7 +844,10 @@
       "在 PDF 文件中加入簽名。",
       "轉換和合併 PDF 與影像。",
       "建立發票並追蹤應收款項。",
-      "在鎖定畫面上保留簡短提醒。"
+      "在鎖定畫面上保留簡短提醒。",
+      "如遇問題或有隱私疑問，",
+      "傳送給其他服務的資訊",
+      "準備工作估價並追蹤進度。"
     ],
     "es": [
       "Idioma",
@@ -1109,7 +1118,10 @@
       "Añade tu firma a documentos PDF.",
       "Convierte y combina PDF e imágenes.",
       "Crea facturas y controla los importes pendientes.",
-      "Mantén recordatorios breves en la pantalla bloqueada."
+      "Mantén recordatorios breves en la pantalla bloqueada.",
+      "Si tienes un problema o una pregunta sobre privacidad,",
+      "Información enviada a otros servicios",
+      "Prepara presupuestos de trabajo y hazles seguimiento."
     ],
     "hi": [
       "भाषा",
@@ -1380,7 +1392,10 @@
       "PDF दस्तावेज़ों में अपने हस्ताक्षर जोड़ें।",
       "PDF और छवियों को बदलें और जोड़ें।",
       "इनवॉइस बनाएँ और बकाया राशि पर नज़र रखें।",
-      "लॉक स्क्रीन पर छोटे रिमाइंडर रखें।"
+      "लॉक स्क्रीन पर छोटे रिमाइंडर रखें।",
+      "किसी समस्या या गोपनीयता संबंधी प्रश्न के लिए,",
+      "अन्य सेवाओं को भेजी गई जानकारी",
+      "काम के अनुमान तैयार करें और उनकी प्रगति पर नज़र रखें।"
     ],
     "ar": [
       "اللغة",
@@ -1651,7 +1666,10 @@
       "أضف توقيعك إلى مستندات PDF.",
       "حوّل ملفات PDF والصور واجمعها.",
       "أنشئ الفواتير وتابع المبالغ المستحقة.",
-      "احتفظ بتذكيرات قصيرة على شاشة القفل."
+      "احتفظ بتذكيرات قصيرة على شاشة القفل.",
+      "إذا واجهت مشكلة أو كان لديك سؤال عن الخصوصية،",
+      "المعلومات المرسلة إلى خدمات أخرى",
+      "أعد تقديرات العمل وتابعها."
     ],
     "pt-BR": [
       "Idioma",
@@ -1922,7 +1940,10 @@
       "Adicione sua assinatura a documentos PDF.",
       "Converta e combine PDFs e imagens.",
       "Crie faturas e acompanhe os valores pendentes.",
-      "Mantenha lembretes curtos na Tela Bloqueada."
+      "Mantenha lembretes curtos na Tela Bloqueada.",
+      "Em caso de problema ou dúvida sobre privacidade,",
+      "Informações enviadas a outros serviços",
+      "Prepare orçamentos de trabalho e acompanhe-os."
     ],
     "bn": [
       "ভাষা",
@@ -2193,7 +2214,10 @@
       "PDF নথিতে আপনার স্বাক্ষর যোগ করুন।",
       "PDF ও ছবি রূপান্তর ও একত্র করুন।",
       "ইনভয়েস তৈরি করুন এবং বকেয়া হিসাব রাখুন।",
-      "লক স্ক্রিনে ছোট অনুস্মারক রাখুন।"
+      "লক স্ক্রিনে ছোট অনুস্মারক রাখুন।",
+      "কোনো সমস্যা বা গোপনীয়তা নিয়ে প্রশ্ন থাকলে,",
+      "অন্য পরিষেবায় পাঠানো তথ্য",
+      "কাজের আনুমানিক খরচ তৈরি করুন এবং তার অগ্রগতি দেখুন।"
     ],
     "ru": [
       "Язык",
@@ -2464,7 +2488,10 @@
       "Добавляйте подпись в документы PDF.",
       "Преобразуйте и объединяйте PDF и изображения.",
       "Создавайте счета и отслеживайте задолженности.",
-      "Размещайте короткие напоминания на экране блокировки."
+      "Размещайте короткие напоминания на экране блокировки.",
+      "Если у вас возникла проблема или вопрос о конфиденциальности,",
+      "Информация, отправляемая другим службам",
+      "Составляйте сметы на работы и отслеживайте их."
     ],
     "ja": [
       "言語",
@@ -2735,7 +2762,10 @@
       "PDF文書に署名を追加します。",
       "PDFと画像を変換・結合できます。",
       "請求書を作成し、未払い額を管理します。",
-      "ロック画面に短いリマインダーを表示します。"
+      "ロック画面に短いリマインダーを表示します。",
+      "問題やプライバシーに関するご質問は、",
+      "他のサービスに送信される情報",
+      "仕事の見積もりを作成し、進捗を管理できます。"
     ],
     "de": [
       "Sprache",
@@ -3006,7 +3036,10 @@
       "Füge PDF-Dokumenten deine Unterschrift hinzu.",
       "PDFs und Bilder konvertieren und zusammenfügen.",
       "Rechnungen erstellen und offene Beträge nachverfolgen.",
-      "Kurze Erinnerungen auf dem Sperrbildschirm anzeigen."
+      "Kurze Erinnerungen auf dem Sperrbildschirm anzeigen.",
+      "Bei einem Problem oder einer Frage zum Datenschutz",
+      "An andere Dienste gesendete Informationen",
+      "Erstellen und verfolgen Sie Kostenvoranschläge für Aufträge."
     ],
     "fr": [
       "Langue",
@@ -3277,7 +3310,10 @@
       "Ajoutez votre signature aux documents PDF.",
       "Convertissez et combinez des PDF et des images.",
       "Créez des factures et suivez les montants dus.",
-      "Gardez de courts rappels sur votre écran verrouillé."
+      "Gardez de courts rappels sur votre écran verrouillé.",
+      "Pour un problème ou une question sur la confidentialité,",
+      "Informations envoyées à d’autres services",
+      "Préparez des devis et assurez leur suivi."
     ],
     "ko": [
       "언어",
@@ -3548,7 +3584,10 @@
       "PDF 문서에 서명을 추가하세요.",
       "PDF와 이미지를 변환하고 결합하세요.",
       "청구서를 만들고 미수금을 추적하세요.",
-      "잠금 화면에 짧은 미리 알림을 표시하세요."
+      "잠금 화면에 짧은 미리 알림을 표시하세요.",
+      "문제나 개인정보 보호에 관한 질문이 있으면",
+      "다른 서비스로 전송되는 정보",
+      "작업 견적을 작성하고 진행 상황을 추적하세요."
     ],
     "id": [
       "Bahasa",
@@ -3819,7 +3858,10 @@
       "Tambahkan tanda tangan Anda ke dokumen PDF.",
       "Konversi dan gabungkan PDF dan gambar.",
       "Buat faktur dan pantau jumlah yang belum dibayar.",
-      "Simpan pengingat singkat di Layar Terkunci."
+      "Simpan pengingat singkat di Layar Terkunci.",
+      "Jika ada masalah atau pertanyaan tentang privasi,",
+      "Informasi yang dikirim ke layanan lain",
+      "Buat estimasi pekerjaan dan tindak lanjuti."
     ],
     "tr": [
       "Dil",
@@ -4090,7 +4132,10 @@
       "PDF belgelerine imzanızı ekleyin.",
       "PDF ve görselleri dönüştürün ve birleştirin.",
       "Fatura oluşturun ve ödenmesi gereken tutarları takip edin.",
-      "Kilit Ekranınızda kısa anımsatıcılar tutun."
+      "Kilit Ekranınızda kısa anımsatıcılar tutun.",
+      "Bir sorun veya gizlilikle ilgili bir sorunuz varsa,",
+      "Diğer hizmetlere gönderilen bilgiler",
+      "İş teklifleri hazırlayın ve takip edin."
     ],
     "it": [
       "Lingua",
@@ -4361,7 +4406,10 @@
       "Aggiungi la tua firma ai documenti PDF.",
       "Converti e combina PDF e immagini.",
       "Crea fatture e tieni traccia degli importi dovuti.",
-      "Tieni brevi promemoria sulla schermata di blocco."
+      "Tieni brevi promemoria sulla schermata di blocco.",
+      "Per un problema o una domanda sulla privacy,",
+      "Informazioni inviate ad altri servizi",
+      "Prepara preventivi di lavoro e seguine l’avanzamento."
     ],
     "vi": [
       "Ngôn ngữ",
@@ -4632,7 +4680,10 @@
       "Thêm chữ ký của bạn vào tài liệu PDF.",
       "Chuyển đổi và kết hợp PDF và hình ảnh.",
       "Tạo hóa đơn và theo dõi số tiền còn phải trả.",
-      "Giữ lời nhắc ngắn trên Màn hình khóa."
+      "Giữ lời nhắc ngắn trên Màn hình khóa.",
+      "Nếu gặp sự cố hoặc có câu hỏi về quyền riêng tư,",
+      "Thông tin được gửi đến các dịch vụ khác",
+      "Lập báo giá công việc và theo dõi tiến độ."
     ],
     "ur": [
       "زبان",
@@ -4903,7 +4954,10 @@
       "PDF دستاویزات میں اپنے دستخط شامل کریں۔",
       "PDF اور تصاویر تبدیل اور یکجا کریں۔",
       "انوائس بنائیں اور واجب الادا رقم کا حساب رکھیں۔",
-      "اپنی لاک اسکرین پر مختصر یاد دہانیاں رکھیں۔"
+      "اپنی لاک اسکرین پر مختصر یاد دہانیاں رکھیں۔",
+      "کسی مسئلے یا رازداری سے متعلق سوال کے لیے،",
+      "دوسری سروسز کو بھیجی گئی معلومات",
+      "کام کے تخمینے تیار کریں اور ان کی پیش رفت پر نظر رکھیں۔"
     ],
     "pl": [
       "Język",
@@ -5174,7 +5228,10 @@
       "Dodaj podpis do dokumentów PDF.",
       "Konwertuj i łącz pliki PDF oraz obrazy.",
       "Twórz faktury i śledź należności.",
-      "Umieszczaj krótkie przypomnienia na ekranie blokady."
+      "Umieszczaj krótkie przypomnienia na ekranie blokady.",
+      "W razie problemu lub pytania dotyczącego prywatności",
+      "Informacje wysyłane do innych usług",
+      "Przygotowuj wyceny prac i śledź ich realizację."
     ],
     "nl": [
       "Taal",
@@ -5445,7 +5502,10 @@
       "Voeg je handtekening toe aan PDF-documenten.",
       "Converteer en combineer pdf’s en afbeeldingen.",
       "Maak facturen en houd openstaande bedragen bij.",
-      "Bewaar korte herinneringen op je toegangsscherm."
+      "Bewaar korte herinneringen op je toegangsscherm.",
+      "Bij een probleem of vraag over privacy",
+      "Informatie die naar andere diensten wordt verzonden",
+      "Maak offertes voor opdrachten en volg ze op."
     ],
     "th": [
       "ภาษา",
@@ -5716,7 +5776,10 @@
       "เพิ่มลายเซ็นของคุณลงในเอกสาร PDF",
       "แปลงและรวม PDF และรูปภาพ",
       "สร้างใบแจ้งหนี้และติดตามยอดค้างชำระ",
-      "เก็บรายการเตือนความจำสั้น ๆ บนหน้าจอล็อก"
+      "เก็บรายการเตือนความจำสั้น ๆ บนหน้าจอล็อก",
+      "หากพบปัญหาหรือมีคำถามเกี่ยวกับความเป็นส่วนตัว",
+      "ข้อมูลที่ส่งไปยังบริการอื่น",
+      "จัดทำใบประมาณราคางานและติดตามความคืบหน้า"
     ],
     "fa": [
       "زبان",
@@ -5987,7 +6050,10 @@
       "امضای خود را به اسناد PDF اضافه کنید.",
       "تبدیل و ترکیب فایل‌های PDF و تصاویر.",
       "فاکتور ایجاد کنید و مبالغ پرداخت‌نشده را پیگیری کنید.",
-      "یادآورهای کوتاه را در صفحه قفل نگه دارید."
+      "یادآورهای کوتاه را در صفحه قفل نگه دارید.",
+      "برای مشکل یا پرسش درباره حریم خصوصی،",
+      "اطلاعات ارسال‌شده به سرویس‌های دیگر",
+      "برآوردهای کاری تهیه کنید و پیگیری‌شان کنید."
     ],
     "uk": [
       "Мова",
@@ -6258,7 +6324,10 @@
       "Додавайте підпис до документів PDF.",
       "Перетворюйте та об’єднуйте PDF і зображення.",
       "Створюйте рахунки та відстежуйте заборгованість.",
-      "Розміщуйте короткі нагадування на замкненому екрані."
+      "Розміщуйте короткі нагадування на замкненому екрані.",
+      "Якщо виникла проблема або запитання щодо конфіденційності,",
+      "Інформація, що надсилається іншим службам",
+      "Складайте кошториси робіт і відстежуйте їх."
     ],
     "mr": [
       "भाषा",
@@ -6529,7 +6598,10 @@
       "PDF दस्तऐवजांमध्ये तुमची स्वाक्षरी जोडा.",
       "PDF आणि प्रतिमा रूपांतरित करा आणि एकत्र करा.",
       "चलने तयार करा आणि येणे बाकी रकमेचा मागोवा घ्या.",
-      "लॉक स्क्रीनवर लहान स्मरणपत्रे ठेवा."
+      "लॉक स्क्रीनवर लहान स्मरणपत्रे ठेवा.",
+      "समस्या किंवा गोपनीयतेबद्दल प्रश्न असल्यास,",
+      "इतर सेवांना पाठवलेली माहिती",
+      "कामाचे अंदाजपत्रक तयार करा आणि त्याचा पाठपुरावा करा."
     ],
     "te": [
       "భాష",
@@ -6800,7 +6872,10 @@
       "PDF పత్రాలకు మీ సంతకాన్ని జోడించండి.",
       "PDFలు, చిత్రాలను మార్చండి మరియు కలపండి.",
       "ఇన్‌వాయిస్‌లు సృష్టించండి మరియు బకాయిలను ట్రాక్ చేయండి.",
-      "లాక్ స్క్రీన్‌పై చిన్న రిమైండర్‌లను ఉంచండి."
+      "లాక్ స్క్రీన్‌పై చిన్న రిమైండర్‌లను ఉంచండి.",
+      "సమస్య లేదా గోప్యత గురించి ప్రశ్న ఉంటే,",
+      "ఇతర సేవలకు పంపిన సమాచారం",
+      "పని అంచనాలను సిద్ధం చేసి వాటిని అనుసరించండి."
     ],
     "ta": [
       "மொழி",
@@ -7071,7 +7146,10 @@
       "PDF ஆவணங்களில் உங்கள் கையொப்பத்தைச் சேர்க்கவும்.",
       "PDF மற்றும் படங்களை மாற்றி ஒன்றிணைக்கவும்.",
       "விலைப்பட்டியல்களை உருவாக்கி நிலுவைத் தொகைகளைக் கண்காணிக்கவும்.",
-      "பூட்டுத் திரையில் குறுகிய நினைவூட்டல்களை வைத்திருங்கள்."
+      "பூட்டுத் திரையில் குறுகிய நினைவூட்டல்களை வைத்திருங்கள்.",
+      "சிக்கல் அல்லது தனியுரிமை குறித்த கேள்விக்கு,",
+      "மற்ற சேவைகளுக்கு அனுப்பப்படும் தகவல்",
+      "பணி மதிப்பீடுகளைத் தயாரித்து அவற்றைப் பின்தொடரவும்."
     ]
   }
 }
