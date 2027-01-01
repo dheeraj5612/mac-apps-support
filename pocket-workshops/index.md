@@ -24,3 +24,5 @@ These ten iPhone and iPad apps process projects, documents, images and recognize
 Camera and photo access are used to import material you choose. Notifications, where available, are scheduled locally. You can change permissions in Settings. Project data stays in the app’s local storage unless you export or share it. Device backups and the services you choose when sharing are subject to their own settings and policies. Deleting an app removes its local data, not copies you have exported or backed up.
 
 The public support site is hosted by GitHub. Information you choose to post there is public and subject to [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Use the support link above for privacy questions without posting private information.
+
+<script src="../localize.js" defer></script>

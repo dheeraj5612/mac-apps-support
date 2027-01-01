@@ -25,3 +25,5 @@ No developer account, advertising SDK, tracking service or developer analytics e
 Queries go directly to the services necessary for the requested operation: [SEC](https://www.sec.gov/privacy) for Tenkay, [USAspending](https://www.usaspending.gov/) for Long Pursuit and [Grants.gov](https://www.grants.gov/) for Grantwick. The SEC receives the contact you supply with requests. Formerly and Undercut contact the sites you configure, including for automatic checks when enabled. Sites receive connection information such as your IP address and requested paths and may log them under their own policies. Opening a source in your browser is subject to that browser's settings. The developer does not receive these searches, contacts or monitored URLs.
 
 Apple handles distribution and any diagnostics you choose to share. GitHub handles voluntary support requests under its own policies. You can edit or remove your own issue content there. Do not submit personal information in a support request.
+
+<script src="../localize.js" defer></script>

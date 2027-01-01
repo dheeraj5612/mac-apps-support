@@ -45,3 +45,5 @@ To delete your data, delete the files you saved, remove the app, and delete its 
 ## Support
 
 [Open an issue](https://github.com/dheeraj5612/mac-apps-support/issues). Issues are public, so leave out private details.
+
+<script src="./localize.js" defer></script>
